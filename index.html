@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<style>html{background:#0A0A0A}</style>
+<script>try{if(localStorage.getItem("lvc-intro")||sessionStorage.getItem("lvc3"))document.documentElement.classList.add("seen")}catch(e){}</script>
 <title>Likhit Vardhan Chiliveri — Business Analyst</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Doto:wght,ROND@100..900,0..100&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght,ROND@100..900,0..100&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Permanent+Marker&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* Signal red surfaces (hero, contact), true-neutral black rooms in between, light paper case pages.
    Doto dot-matrix = ticker board display; Geist for reading; Geist Mono for machine labels; Permanent Marker only on disk labels. */
@@ -121,6 +124,7 @@ details.math pre{font-family:var(--mono);font-size:12px;background:#f4f4f1;borde
 #stampsBtn{position:fixed;left:var(--pad);bottom:18px;z-index:55;font-family:var(--mono);font-size:11px;letter-spacing:.1em;background:#f2efe6;color:#111;border:0;border-radius:6px;padding:9px 12px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35);transform:rotate(-2deg)}
 #stamps{position:fixed;left:var(--pad);bottom:62px;z-index:56;width:min(380px,88vw);background:#f2efe6;color:#111;border-radius:8px;padding:18px;box-shadow:0 30px 60px rgba(0,0,0,.45);display:none;transform-origin:bottom left}
 #stamps.on{display:block}
+#mkt,#sound,#stampsBtn,#stamps,#stampToast{display:none!important}
 #stamps h4{font-family:var(--mono);font-size:11px;letter-spacing:.12em;margin-bottom:12px;display:flex;justify-content:space-between}
 #stamps .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .stamp{aspect-ratio:1;border:2px dashed #c9c4b4;border-radius:50%;display:grid;place-items:center;text-align:center;padding:8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;color:#aaa;line-height:1.3;position:relative}
@@ -197,7 +201,7 @@ body.audit #auditTag{display:block}
   .cp-links a{border:0!important;padding:0 10px 0 0!important;font-size:9px!important}.cp-links a::after{content:" " attr(href)!important;text-transform:none!important;letter-spacing:0!important}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Likhit Vardhan Chiliveri", "jobTitle": "Business Analyst", "telephone": "+1-940-629-2733", "email": "mailto:likhitvardhanchiliveri@gmail.com", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of North Texas"}, {"@type": "CollegeOrUniversity", "name": "Osmania University"}], "knowsAbout": ["FP&A", "Variance analysis", "SQL", "Power BI", "Tableau", "Excel", "Python", "Oracle Cloud ERP", "Supply chain analytics"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)"}, {"@type": "EducationalOccupationalCredential", "name": "Microsoft Office Specialist: Excel Associate (Office 2019)"}, {"@type": "EducationalOccupationalCredential", "name": "Claude Academy: AI Fluency: Framework and Foundations"}, {"@type": "EducationalOccupationalCredential", "name": "Claude Academy: Introduction to Claude Cowork"}, {"@type": "EducationalOccupationalCredential", "name": "IBM Artificial Intelligence Fundamentals"}], "sameAs": ["https://www.linkedin.com/in/likhitvardhanchiliveri/", "https://github.com/LIKHITCH19", "https://public.tableau.com/app/profile/likhit.vardhan.chiliveri"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Likhit Vardhan Chiliveri", "jobTitle": "Business Analyst", "email": "mailto:likhitvardhanchiliveri@gmail.com", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of North Texas"}, {"@type": "CollegeOrUniversity", "name": "Osmania University"}], "knowsAbout": ["FP&A", "Variance analysis", "SQL", "Power BI", "Tableau", "Excel", "Python", "Oracle Cloud ERP", "Supply chain analytics"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)"}, {"@type": "EducationalOccupationalCredential", "name": "Microsoft Office Specialist: Excel Associate (Office 2019)"}, {"@type": "EducationalOccupationalCredential", "name": "Claude Academy: AI Fluency: Framework and Foundations"}, {"@type": "EducationalOccupationalCredential", "name": "Claude Academy: Introduction to Claude Cowork"}, {"@type": "EducationalOccupationalCredential", "name": "IBM Artificial Intelligence Fundamentals"}], "sameAs": ["https://www.linkedin.com/in/likhitvardhanchiliveri/", "https://github.com/LIKHITCH19", "https://public.tableau.com/app/profile/likhit.vardhan.chiliveri"]}</script>
 <style>
 .lens-host{position:relative}
 .lens-layer{position:absolute;left:0;top:0;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(circle 1px at -99px -99px,#000,transparent);mask-image:radial-gradient(circle 1px at -99px -99px,#000,transparent)}
@@ -251,6 +255,14 @@ body.audit #auditTag{display:block}
 .cr-head p{color:var(--fog);font-size:15px;max-width:40ch}
 .cr-head a{color:#fff}
 .wallet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;perspective:1600px}
+.courses{grid-column:span 2;align-self:center;padding-left:clamp(0px,2vw,28px)}
+.courses h3{font-size:13px;font-weight:600;color:var(--fog);margin:0 0 8px}
+.courses ul{list-style:none;margin:0;padding:0}
+.courses li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.courses li b{font-weight:500;color:#e8e8e8}
+.courses li span{color:var(--fog);font-size:13px;white-space:nowrap}
+@media(max-width:1000px){.courses{grid-column:1/-1;padding-left:0;margin-top:14px}}
+@media(max-width:520px){.courses li{flex-direction:column;gap:2px}}
 .cred{all:unset;box-sizing:border-box;cursor:pointer;aspect-ratio:1.586;display:block;position:relative}
 .cred .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1);border-radius:14px}
 .cred.flip .in{transform:rotateY(180deg)}
@@ -428,14 +440,15 @@ section{scroll-margin-top:90px}
 
 <!-- ============ INTRO: disk read ============ -->
 <style>
-#intro{position:fixed;inset:0;z-index:100;background:#000;color:#fff;display:grid;place-items:center;text-align:center}
+#intro{position:fixed;inset:0;z-index:100;background:#000;color:#fff;display:grid;place-items:center;text-align:center;animation:introGone 0s 2.2s forwards}
+@keyframes introGone{to{visibility:hidden;opacity:0}}
+html.seen #intro{display:none}
 #intro .r{font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:#9a9a9a}
 #intro .blocks{display:flex;gap:4px;justify-content:center;margin:16px 0 26px}
 #intro .blocks i{width:10px;height:14px;background:#2a2a2a}
 #intro .blocks i.on{background:var(--red)}
 #intro .name{font-size:clamp(44px,9vw,140px);color:#fff}
 #intro .wipe{position:absolute;inset:0;background:var(--red);transform:translateY(100%)}
-#intro .skip{position:absolute;right:22px;bottom:20px;background:none;border:1px solid #333;color:#888;font-family:var(--mono);font-size:11px;letter-spacing:.12em;padding:8px 12px;border-radius:999px;cursor:pointer}
 </style>
 <div id="intro" aria-hidden="true">
   <div>
@@ -444,7 +457,6 @@ section{scroll-margin-top:90px}
     <div class="name dot" id="introName" data-text="I'M LIKHIT">I'M LIKHIT</div>
   </div>
   <div class="wipe" id="wipe"></div>
-  <button class="skip" type="button" id="skip">SKIP</button>
 </div>
 
 <!-- ============ NAV: pill ============ -->
@@ -472,7 +484,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
 
 <!-- ============ HERO: red grid + 3D floppy ============ -->
 <style>
-#top{position:relative;min-height:100svh;background:var(--red);overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:clamp(88px,13vh,130px) var(--pad) 22px;isolation:isolate}
+#top{position:relative;min-height:100svh;background:var(--red);overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:clamp(88px,13vh,130px) var(--pad) 22px;padding-top:clamp(88px,13svh,130px);isolation:isolate}
 #top::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(0,0,0,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.09) 1px,transparent 1px);background-size:44px 44px;background-position:center top}
 #top::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 70% 55% at 50% 70%,rgba(255,255,255,.12),transparent 70%),linear-gradient(transparent 75%,rgba(0,0,0,.18))}
 .h-hi{color:#fff;font-size:clamp(20px,2.6vw,38px);margin-bottom:12px}
@@ -624,7 +636,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
         <div><b class="dot" data-n="7">7</b><span>case studies</span></div>
         <div><b class="dot" data-n="3">3</b><span>live dashboards</span></div>
         <div><b class="dot" data-n="4.4" data-suf="M">4.4M</b><span>rows queried</span></div>
-        <div><b class="dot" data-n="8">8</b><span>certificates</span></div>
+        <div><b class="dot" data-n="2">2</b><span>Microsoft certifications</span></div>
       </div>
       <div class="fields">
         <div><div class="k">Experience</div><div class="v">Four analyst roles since 2023</div></div>
@@ -657,7 +669,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
 .work-head h2{font-size:clamp(52px,10vw,160px);color:#fff}
 .work-head p{margin-top:16px;color:var(--fog);font-size:15px}
 .work-head p b{color:#fff;font-weight:500}
-#caseStage{position:relative;height:min(82vh,760px);margin-top:10px}
+#caseStage{position:relative;height:min(82vh,760px);height:min(82svh,760px);margin-top:10px}
 #caseStage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #caseStage .tip{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#777;pointer-events:none;text-align:center}
 #caseStage .lbl{position:absolute;pointer-events:none;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:#fff;background:#000;border:1px solid #333;padding:6px 10px;border-radius:6px;white-space:nowrap;opacity:0;transform:translate(-50%,-140%);transition:opacity .15s}
@@ -739,7 +751,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
           <p><b>MS, Business Analytics</b>University of North Texas<span class="yr">2025 — 2026</span></p>
           <div class="course"><span>BI Foundations</span><span>Model-Based Business Intelligence</span><span>Predictive Analytics</span><span>Data Mining</span><span>Data Visualization</span><span>Database Systems</span><span>Business Decision Processes</span><span>Information Systems Development</span><span>Marketing Metrics for Managers</span><span>Blockchain</span><span>Business Analytics Capstone</span></div>
           <p style="margin-top:20px"><b>BBA</b>Osmania University<span class="yr">2021 — 2024</span></p></div>
-        <div class="blk"><h3>Certifications</h3><p><a href="#creds" style="color:#fff">8 credentials, in the wallet below ↓</a></p></div>
+        <div class="blk"><h3>Certifications</h3><p><a href="#creds" style="color:#fff">2 Microsoft certifications and 6 short courses, below ↓</a></p></div>
         <div class="blk"><h3>Toolkit bridge</h3><svg id="tkBridge" viewBox="0 0 420 260" role="img" aria-label="Tools added at each stage: Caterpillar 9, ACKO 7, MS coursework 3, UNT 2, NOV 5, portfolio projects 5, total 31"></svg><p class="tk-note" id="tkNote">Hover a bar to see what each stage added.</p></div>
         </div>
     </div>
@@ -760,8 +772,14 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
 <!-- ============ CREDENTIALS ============ -->
 <section id="creds" aria-labelledby="cr-h">
   <div class="wrap">
-    <div class="cr-head"><h2 class="dot scr kin" id="cr-h" data-text="CREDENTIALS">CREDENTIALS</h2><p>Eight cards in the wallet. Click one to turn it over. <a href="https://www.linkedin.com/in/likhitvardhanchiliveri/details/certifications/" target="_blank" rel="noopener">See them on LinkedIn</a></p></div>
-    <div class="wallet" id="wallet"><button type="button" class="cred t-ms" style="--k:0" aria-label="Power BI Data Analyst Associate, Microsoft, Microsoft Certified"><span class="in"><span class="fr"><span class="iss">Microsoft</span><span class="mono-g" aria-hidden="true">MS</span><span class="ct">Power BI Data Analyst Associate</span><span class="cd">Microsoft Certified · PL-300</span></span><span class="bk"><span class="iss">Microsoft</span><span class="cid">PL-300</span><span class="cd">Microsoft Certified · PL-300</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-ms" style="--k:1" aria-label="Office Specialist: Excel Associate, Microsoft, Issued Oct 2024"><span class="in"><span class="fr"><span class="iss">Microsoft</span><span class="mono-g" aria-hidden="true">MS</span><span class="ct">Office Specialist: Excel Associate</span><span class="cd">Issued Oct 2024</span></span><span class="bk"><span class="iss">Microsoft</span><span class="cid">Office 2019</span><span class="cd">Issued Oct 2024</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-an" style="--k:2" aria-label="Claude Academy: AI Fluency: Framework and Foundations, Anthropic, Issued Sep 2026"><span class="in"><span class="fr"><span class="iss">Anthropic</span><span class="mono-g" aria-hidden="true">AI</span><span class="ct">Claude Academy: AI Fluency: Framework and Foundations</span><span class="cd">Issued Sep 2026</span></span><span class="bk"><span class="iss">Anthropic</span><span class="cid">ID a2a0ba08…43a8</span><span class="cd">Issued Sep 2026</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-an" style="--k:3" aria-label="Claude Academy: Introduction to Claude Cowork, Anthropic, Issued Sep 2026"><span class="in"><span class="fr"><span class="iss">Anthropic</span><span class="mono-g" aria-hidden="true">AI</span><span class="ct">Claude Academy: Introduction to Claude Cowork</span><span class="cd">Issued Sep 2026</span></span><span class="bk"><span class="iss">Anthropic</span><span class="cid">ID 9f06b8f5…7f10</span><span class="cd">Issued Sep 2026</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-ibm" style="--k:4" aria-label="Artificial Intelligence Fundamentals, IBM, Issued Oct 2024"><span class="in"><span class="fr"><span class="iss">IBM</span><span class="mono-g" aria-hidden="true">IBM</span><span class="ct">Artificial Intelligence Fundamentals</span><span class="cd">Issued Oct 2024</span></span><span class="bk"><span class="iss">IBM</span><span class="cid">IBM SkillsBuild</span><span class="cd">Issued Oct 2024</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-cs" style="--k:5" aria-label="AI Fundamentals with IBM SkillsBuild, Cisco, Issued Nov 2024"><span class="in"><span class="fr"><span class="iss">Cisco</span><span class="mono-g" aria-hidden="true">CS</span><span class="ct">AI Fundamentals with IBM SkillsBuild</span><span class="cd">Issued Nov 2024</span></span><span class="bk"><span class="iss">Cisco</span><span class="cid">Cisco Networking Academy</span><span class="cd">Issued Nov 2024</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-dc" style="--k:6" aria-label="Introduction to Python, DataCamp, Completed Aug 2025"><span class="in"><span class="fr"><span class="iss">DataCamp</span><span class="mono-g" aria-hidden="true">DC</span><span class="ct">Introduction to Python</span><span class="cd">Issued Aug 2025</span></span><span class="bk"><span class="iss">DataCamp</span><span class="cid">4 hours</span><span class="cd">Issued Aug 2025</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-dc" style="--k:7" aria-label="Introduction to R, DataCamp, Completed Aug 2025"><span class="in"><span class="fr"><span class="iss">DataCamp</span><span class="mono-g" aria-hidden="true">DC</span><span class="ct">Introduction to R</span><span class="cd">Issued Aug 2025</span></span><span class="bk"><span class="iss">DataCamp</span><span class="cid">4 hours</span><span class="cd">Issued Aug 2025</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button></div>
+    <div class="cr-head"><h2 class="dot scr kin" id="cr-h" data-text="CREDENTIALS">CREDENTIALS</h2><p>Two Microsoft certifications. Click a card to turn it over. <a href="https://www.linkedin.com/in/likhitvardhanchiliveri/details/certifications/" target="_blank" rel="noopener">See them on LinkedIn</a></p></div>
+    <div class="wallet" id="wallet"><button type="button" class="cred t-ms" style="--k:0" aria-label="Power BI Data Analyst Associate, Microsoft, Microsoft Certified"><span class="in"><span class="fr"><span class="iss">Microsoft</span><span class="mono-g" aria-hidden="true">MS</span><span class="ct">Power BI Data Analyst Associate</span><span class="cd">Microsoft Certified · PL-300</span></span><span class="bk"><span class="iss">Microsoft</span><span class="cid">PL-300</span><span class="cd">Microsoft Certified · PL-300</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><button type="button" class="cred t-ms" style="--k:1" aria-label="Office Specialist: Excel Associate, Microsoft, Issued Oct 2024"><span class="in"><span class="fr"><span class="iss">Microsoft</span><span class="mono-g" aria-hidden="true">MS</span><span class="ct">Office Specialist: Excel Associate</span><span class="cd">Issued Oct 2024</span></span><span class="bk"><span class="iss">Microsoft</span><span class="cid">Office 2019</span><span class="cd">Issued Oct 2024</span><span class="vf">LISTED ON LINKEDIN</span></span></span></button><div class="courses"><h3>Short courses</h3><ul>
+<li><b>Claude Academy: AI Fluency, Framework and Foundations</b><span>Anthropic · Sep 2026</span></li>
+<li><b>Claude Academy: Introduction to Claude Cowork</b><span>Anthropic · Sep 2026</span></li>
+<li><b>Artificial Intelligence Fundamentals</b><span>IBM · Oct 2024</span></li>
+<li><b>AI Fundamentals with IBM SkillsBuild</b><span>Cisco · Nov 2024</span></li>
+<li><b>Introduction to Python, Introduction to R</b><span>DataCamp · Aug 2025</span></li>
+</ul></div></div>
   </div>
 </section>
 
@@ -828,7 +846,6 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin
   <div class="wrap">
     <h2 class="dot scr kin" id="c-h" data-text="LET'S MAKE IT ADD UP">LET'S MAKE IT ADD UP</h2>
     <button class="mail" type="button" id="mail"><span>likhitvardhanchiliveri@gmail.com</span><small id="mailT">COPY</small></button>
-    <div class="phone"><a href="tel:+19406292733" id="tel">+1 (940) 629-2733</a><button type="button" id="telCopy" style="all:unset;cursor:pointer"><small id="telT" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;background:#000;color:#fff;padding:6px 9px;border-radius:6px">COPY</small></button></div>
     <div class="socials">
       <a href="https://www.linkedin.com/in/likhitvardhanchiliveri/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/LIKHITCH19" target="_blank" rel="noopener">GitHub</a>
@@ -1054,20 +1071,19 @@ function scramble(el, dur = 1100) {
 /* ---------- intro ---------- */
 const intro = $('#intro'), blocks = $('#blocks');
 for (let i = 0; i < 18; i++) blocks.appendChild(document.createElement('i'));
-let seen = false; try { seen = sessionStorage.getItem('lvc3') === '1'; } catch (e) {}
-function heroIn() { window.__heroIn = performance.now(); scramble($('#top .h-hi'), 700); scramble($('#top .h-title'), 1300); gsap.from('#top .h-sub, #top .scroll', { opacity: 0, y: 10, duration: 0.8, delay: 0.6, stagger: 0.1 }); window.dispatchEvent(new Event('hero-in')); }
-function endIntro() { if (intro.dataset.done) return; intro.dataset.done = 1; try { sessionStorage.setItem('lvc3', '1'); } catch (e) {}
+let seen = false; try { seen = localStorage.getItem('lvc-intro') === '1' || sessionStorage.getItem('lvc3') === '1'; } catch (e) {}
+function heroIn() { window.__heroIn = performance.now(); scramble($('#top .h-hi'), 350); scramble($('#top .h-title'), 650); gsap.from('#top .h-sub, #top .scroll', { opacity: 0, y: 10, duration: 0.5, delay: 0.25, stagger: 0.08 }); window.dispatchEvent(new Event('hero-in')); }
+function endIntro() { if (intro.dataset.done) return; intro.dataset.done = 1; try { localStorage.setItem('lvc-intro', '1'); sessionStorage.setItem('lvc3', '1'); } catch (e) {}
+  ['keydown', 'pointerdown', 'wheel', 'touchstart'].forEach(t => removeEventListener(t, endIntro));
   if (reduce) { intro.remove(); heroIn(); return; }
-  gsap.timeline().to('#wipe', { y: '0%', duration: 0.55, ease: 'power3.in' }).set(intro, { background: 'transparent' }).set('#intro > div, #skip', { display: 'none' }).call(heroIn).to('#wipe', { y: '-100%', duration: 0.7, ease: 'power3.out' }).call(() => intro.remove()); }
-$('#skip').addEventListener('click', endIntro);
-addEventListener('keydown', function k() { endIntro(); removeEventListener('keydown', k); });
+  gsap.timeline().to('#wipe', { y: '0%', duration: 0.28, ease: 'power3.in' }).set(intro, { background: 'transparent' }).set('#intro > div', { display: 'none' }).call(heroIn).to('#wipe', { y: '-100%', duration: 0.38, ease: 'power3.out' }).call(() => intro.remove()); }
 if (reduce || seen) { intro.remove(); heroIn(); }
 else {
+  ['keydown', 'pointerdown', 'wheel', 'touchstart'].forEach(t => addEventListener(t, endIntro, { passive: true }));
   const bs = [...blocks.children], R = $('#introR'), n = { v: 0 };
-  gsap.set('#introName', { opacity: 0 });
-  gsap.to(n, { v: 18, duration: 1.4, ease: 'steps(18)', onUpdate: () => { const k = Math.round(n.v); bs.forEach((b, i) => b.classList.toggle('on', i < k)); R.textContent = 'READING DISK A: ' + String(Math.round(k / 18 * 1440)).padStart(4, '0') + ' KB'; } });
-  setTimeout(() => { gsap.set('#introName', { opacity: 1 }); scramble($('#introName'), 900).then(() => setTimeout(endIntro, 380)); }, 1350);
-  setTimeout(endIntro, 5200);
+  gsap.set('#introName', { display: 'none' });
+  gsap.to(n, { v: 18, duration: 0.5, ease: 'steps(18)', onUpdate: () => { const k = Math.round(n.v); bs.forEach((b, i) => b.classList.toggle('on', i < k)); R.textContent = 'READING DISK A: ' + String(Math.round(k / 18 * 1440)).padStart(4, '0') + ' KB'; }, onComplete: () => setTimeout(endIntro, 120) });
+  setTimeout(endIntro, 1400);
 }
 
 /* ---------- kinetic dot titles: weight follows scroll velocity ---------- */
@@ -1109,7 +1125,6 @@ if (reduce) { pb.style.width = '99.6%'; fin(); }
 else { const o = { v: 0 }; ScrollTrigger.create({ trigger: '.term', start: 'top 80%', once: true, onEnter: () => gsap.to(o, { v: 99.6, duration: 3, ease: 'power2.out', onUpdate: () => { pb.style.width = o.v + '%'; pt.textContent = 'Reconciling… ' + o.v.toFixed(1) + '%'; }, onComplete: fin }) }); }
 
 /* ---------- copy email ---------- */
-$('#telCopy').addEventListener('click', () => { const t = $('#telT'); try { navigator.clipboard.writeText('+1 940-629-2733').then(() => { t.textContent = 'COPIED'; setTimeout(() => t.textContent = 'COPY', 1500); }, () => {}); } catch (e) {} });
 $('#mail').addEventListener('click', () => { const t = $('#mailT'); try { navigator.clipboard.writeText('likhitvardhanchiliveri@gmail.com').then(() => { t.textContent = 'COPIED'; window.SFX.tick(); setTimeout(() => t.textContent = 'COPY', 1500); }, () => {}); } catch (e) {} });
 
 /* ---------- disk list + case page ---------- */
@@ -1373,7 +1388,7 @@ rm.innerHTML = `<div class="box"><button class="x" type="button">[ESC] CLOSE</bu
 <h4>BUILT WITH</h4>HTML, CSS and plain JavaScript. Three.js for the floppy disks (lit with a room environment, real shadows, a fake volumetric spotlight). GSAP and ScrollTrigger for motion, Lenis for scrolling, sql.js for the DFW console. Doto, Geist, Geist Mono and Permanent Marker from Google Fonts. Every chart on the disks is the real chart from its repository.
 <h4>SHORTCUTS</h4><kbd>/</kbd> or <kbd>Ctrl K</kbd> open the drive directory · <kbd>1</kbd>–<kbd>7</kbd> pull a disk · <kbd>←</kbd><kbd>→</kbd> + <kbd>Enter</kbd> on the case · <kbd>=</kbd> spreadsheet mode · <kbd>C</kbd> copy email · <kbd>Esc</kbd> put things back. There is also a cheat code for an audit mode.
 <h4>ACCESSIBILITY</h4>Respects reduced-motion settings (no intro, no smooth scroll, still 3D). Every disk is reachable by keyboard and listed as plain text under the case. Case studies are real HTML, and print as one-page memos.
-<h4>CHANGELOG</h4>v0.8 · full audit: readable numbers, LED headline, chart peek on the work list, nav highlights, wider toolkit, background charts only on hero, about and contact.<br>v0.7 · silver replaces gold, credential wallet (8), numbers row, Gantt hover cards, KPI per role, toolkit bridge, month-end close checklist, kinetic marquee.<br>v0.6 · phone number, data lens behind every section, scroll readout.<br>v0.5 · what-if driver model and clickable bridge on Chipotle, SQL console on DFW, assumptions and limits on every case, audit stamps, drive directory, reconcile game, spreadsheet and audit modes, print-to-memo.<br>v0.4 · softer red, highlighted company names, full name on the disk, coursework, more certifications and tools.<br>v0.3 · floppy-disk case, light case pages, ID badge with photo, ticker tape.<br>v0.2 · first pass at structure.<br>v0.1 · first prototype.</div>`;
+<h4>CHANGELOG</h4>v0.8 · full audit: readable numbers, LED headline, chart peek on the work list, nav highlights, wider toolkit, background charts only on hero, about and contact.<br>v0.7 · silver replaces gold, credential wallet (8), numbers row, Gantt hover cards, KPI per role, toolkit bridge, month-end close checklist, kinetic marquee.<br>v0.6 · data lens behind every section, scroll readout.<br>v0.5 · what-if driver model and clickable bridge on Chipotle, SQL console on DFW, assumptions and limits on every case, audit stamps, drive directory, reconcile game, spreadsheet and audit modes, print-to-memo.<br>v0.4 · softer red, highlighted company names, full name on the disk, coursework, more certifications and tools.<br>v0.3 · floppy-disk case, light case pages, ID badge with photo, ticker tape.<br>v0.2 · first pass at structure.<br>v0.1 · first prototype.</div>`;
 document.body.appendChild(rm);
 const openReadme = () => { rm.classList.add('on'); rm.querySelector('.x').focus(); }, closeReadme = () => rm.classList.remove('on');
 rm.querySelector('.x').addEventListener('click', closeReadme); rm.addEventListener('click', e => { if (e.target === rm) closeReadme(); });
@@ -1388,12 +1403,11 @@ const ENTRIES = [
   ...P.map((p, i) => ({ k: String(i + 1), name: `${p.id.toUpperCase().replace('-', '_').slice(0, 8)}.${EXT[p.id]}`, desc: p.title.split(':')[0], run: () => window.openDisk(i) })),
   { k: 'A', name: 'ABOUT.TXT', desc: 'Who I am', run: () => go('#about') },
   { k: 'T', name: 'TIMELINE.LOG', desc: 'Experience', run: () => go('#record') },
-  { k: 'W', name: 'WALLET.DAT', desc: '8 credentials', run: () => go('#creds') },
+  { k: 'W', name: 'WALLET.DAT', desc: '2 certifications, 6 courses', run: () => go('#creds') },
   { k: 'H', name: 'HABITS.SYS', desc: 'How I work + reconcile game', run: () => go('#persona') },
   { k: 'C', name: 'CONTACT.EXE', desc: 'Copy email', run: () => { go('#contact'); $('#mail').click(); } },
   { k: 'X', name: 'SHEET.XLS', desc: 'Spreadsheet mode', run: () => window.toggleExcel(true) },
-  { k: 'R', name: 'README.TXT', desc: 'How this site was built', run: openReadme },
-  { k: 'S', name: 'STAMPS.DAT', desc: 'Audit stamps', run: () => sp.classList.add('on') }
+  { k: 'R', name: 'README.TXT', desc: 'How this site was built', run: openReadme }
 ];
 let sel = 0, vis = ENTRIES;
 function go(h) { const el = $(h); window.__lenis ? window.__lenis.scrollTo(el) : el.scrollIntoView(); }
@@ -1719,21 +1733,21 @@ function labelCanvas({ title, lines = [], no, img, star, ink = '#1d2f7a', total 
 /* ---- disk model (3.5" floppy, save-icon orientation) ---- */
 const metalMat = new THREE.MeshStandardMaterial({ color: 0xc9ccd1, metalness: 1, roughness: 0.3 });
 const slotMat = new THREE.MeshStandardMaterial({ color: 0x0b0b0b, roughness: 0.5 });
-const holeMat = new THREE.MeshBasicMaterial({ color: 0x050505 });
+const holeMat = new THREE.MeshBasicMaterial({ color: 0x050505, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
 const bodyGeo = new RoundedBoxGeometry(9, 9.4, 0.34, 4, 0.22);
 function makeDisk({ color, canvas, flip = false, maxAniso = 8 }) {
   const outer = new THREE.Group(), inner = new THREE.Group(); outer.add(inner);
   const body = new THREE.Mesh(bodyGeo, new THREE.MeshPhysicalMaterial({ color, roughness: 0.5, clearcoat: 0.35, clearcoatRoughness: 0.55 }));
   body.castShadow = body.receiveShadow = true; inner.add(body);
-  const recess = new THREE.Mesh(new THREE.PlaneGeometry(7.8, 5.5), new THREE.MeshStandardMaterial({ color: new THREE.Color(color).multiplyScalar(0.8), roughness: 0.7 })); recess.position.set(0, -1.75, 0.1705); inner.add(recess);
+  const recess = new THREE.Mesh(new THREE.PlaneGeometry(7.8, 5.5), new THREE.MeshStandardMaterial({ color: new THREE.Color(color).multiplyScalar(0.8), roughness: 0.7, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 })); recess.position.set(0, -1.75, 0.178); inner.add(recess);
   const tex = new THREE.CanvasTexture(canvas); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = maxAniso;
   if (flip) { tex.center.set(0.5, 0.5); tex.rotation = Math.PI; }
-  const label = new THREE.Mesh(new THREE.PlaneGeometry(7.5, 5.13), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.88 })); label.position.set(0, -1.75, 0.172); inner.add(label);
+  const label = new THREE.Mesh(new THREE.PlaneGeometry(7.5, 5.13), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.88, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); label.position.set(0, -1.75, 0.186); inner.add(label);
   const shutter = new THREE.Mesh(new THREE.BoxGeometry(5.3, 3.15, 0.04), metalMat); shutter.position.set(0.45, 3.05, 0.19); shutter.castShadow = true; inner.add(shutter);
   const slot = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 2.2), slotMat); slot.position.set(0.95, 0.1, 0.021); shutter.add(slot);
   const shutterB = shutter.clone(); shutterB.position.z = -0.19; inner.add(shutterB);
   const hub = new THREE.Mesh(new THREE.CylinderGeometry(1.25, 1.25, 0.04, 48), metalMat); hub.rotation.x = Math.PI / 2; hub.position.set(0, -0.4, -0.19); inner.add(hub);
-  const wp = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.6), holeMat); wp.position.set(-3.95, -4.15, 0.172); inner.add(wp);
+  const wp = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.6), holeMat); wp.position.set(-3.95, -4.15, 0.186); inner.add(wp);
   const wp2 = wp.clone(); wp2.position.x = 3.95; inner.add(wp2);
   if (flip) inner.rotation.z = Math.PI;
   outer.userData = { shutter, shutterB, body };
@@ -1742,7 +1756,7 @@ function makeDisk({ color, canvas, flip = false, maxAniso = 8 }) {
 function shadowTex() { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const r = g.createRadialGradient(128, 128, 0, 128, 128, 128); r.addColorStop(0, 'rgba(0,0,0,.55)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, 256, 256); return new THREE.CanvasTexture(c); }
 function makeRenderer(stage, shadows) {
   const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-  r.setPixelRatio(Math.min(devicePixelRatio, 1.75)); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+  r.setPixelRatio(Math.min(devicePixelRatio, innerWidth < 700 ? 2 : 1.75)); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
   if (shadows) { r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; }
   stage.appendChild(r.domElement); return r;
 }
@@ -1750,6 +1764,10 @@ function envFor(r) { const pm = new THREE.PMREMGenerator(r); const t = pm.fromSc
 const ALL_SCENES = [];
 addEventListener('audit-mode', e => ALL_SCENES.forEach(sc => sc.traverse(o => { if (o.material && 'wireframe' in o.material && !o.isPoints) o.material.wireframe = e.detail; })));
 function guard(r, stage) { r.domElement.addEventListener('webglcontextlost', ev => { ev.preventDefault(); stage.classList.add('nogl'); r.domElement.style.display = 'none'; }); }
+const COARSE = matchMedia('(pointer: coarse)').matches;
+function onStageResize(stage, fn) { let lw = stage.clientWidth, lh = stage.clientHeight, raf = 0;
+  addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const w = stage.clientWidth, h = stage.clientHeight;
+    if (w === lw && (h === lh || (COARSE && Math.abs(h - lh) < 220))) return; lw = w; lh = h; fn(); }); }); }
 function visible(el, cb) { new IntersectionObserver(([e]) => cb(e.isIntersecting), { threshold: 0.01 }).observe(el); }
 
 /* ================= HERO DISK ================= */
@@ -1759,13 +1777,13 @@ function visible(el, cb) { new IntersectionObserver(([e]) => cb(e.isIntersecting
   if (r) {
     guard(r, stage);
     const scene = new THREE.Scene(); scene.environment = envFor(r); ALL_SCENES.push(scene);
-    const cam = new THREE.PerspectiveCamera(28, 1, 0.1, 200); cam.position.set(0, 1.5, 42); cam.lookAt(0, 0, 0);
+    const cam = new THREE.PerspectiveCamera(28, 1, 5, 160); cam.position.set(0, 1.5, 42); cam.lookAt(0, 0, 0);
     const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(-8, 14, 16); scene.add(key);
     const disk = makeDisk({ color: 0x1b1b1d, canvas: labelCanvas({ title: 'LIKHIT VARDHAN CHILIVERI', lines: ['business analysis', 'FY21 → FY26 — reconciled ✓'], no: 0 }), maxAniso: r.capabilities.getMaxAnisotropy() });
     scene.add(disk);
     const sh = new THREE.Mesh(new THREE.PlaneGeometry(14, 4), new THREE.MeshBasicMaterial({ map: shadowTex(), transparent: true, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.y = -7.2; scene.add(sh);
-    const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.position.z = w / h < 1 ? 50 : 31; cam.updateProjectionMatrix(); };
-    resize(); addEventListener('resize', resize);
+    const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.position.z = w / h < 1 ? 41 : 31; cam.updateProjectionMatrix(); };
+    resize(); onStageResize(stage, resize);
     let tx = 0, ty = 0, mx = 0, my = 0, drag = false, lx = 0, ly = 0, spinY = -0.35, spinX = 0, hover = false, on = true, intro = 0, busy = false, dropY = 11;
     stage.addEventListener('pointerenter', () => hover = true); stage.addEventListener('pointerleave', () => { hover = false; drag = false; });
     addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - 0.5) * 2; ty = (e.clientY / innerHeight - 0.5) * 2; if (drag) { spinY += (e.clientX - lx) * 0.012; spinX += (e.clientY - ly) * 0.008; lx = e.clientX; ly = e.clientY; } }, { passive: true });
@@ -1802,9 +1820,9 @@ function visible(el, cb) { new IntersectionObserver(([e]) => cb(e.isIntersecting
     guard(r, stage);
     const scene = new THREE.Scene(); scene.environment = envFor(r); scene.environmentIntensity = 0.35; ALL_SCENES.push(scene);
     scene.fog = new THREE.Fog(0x0a0a0a, 40, 90);
-    const cam = new THREE.PerspectiveCamera(32, 1, 0.1, 200);
+    const cam = new THREE.PerspectiveCamera(32, 1, 5, 160);
     const amb = new THREE.HemisphereLight(0xffffff, 0x101010, 0.25); scene.add(amb);
-    const spot = new THREE.SpotLight(0xfff3e6, 2400, 0, Math.PI / 7.5, 0.55, 2); spot.position.set(2, 34, 8); spot.target.position.set(0, 2, 0); spot.castShadow = true; spot.shadow.mapSize.set(2048, 2048); spot.shadow.bias = -0.0004; spot.shadow.radius = 6; scene.add(spot, spot.target);
+    const spot = new THREE.SpotLight(0xfff3e6, 2400, 0, Math.PI / 7.5, 0.55, 2); spot.position.set(2, 34, 8); spot.target.position.set(0, 2, 0); spot.castShadow = true; spot.shadow.mapSize.setScalar(COARSE ? 1024 : 2048); spot.shadow.bias = -0.0004; spot.shadow.normalBias = 0.03; spot.shadow.radius = 6; scene.add(spot, spot.target);
     const rim = new THREE.DirectionalLight(0xff4a3d, 0.9); rim.position.set(-14, 6, -12); scene.add(rim);
     // light cone (fake volumetric)
     const coneMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, uniforms: { uT: { value: 0 } },
@@ -1837,7 +1855,7 @@ function visible(el, cb) { new IntersectionObserver(([e]) => cb(e.isIntersecting
     if (!reduce && window.ScrollTrigger) ScrollTrigger.create({ trigger: '#work', start: 'top 85%', end: 'top 12%', onUpdate: s => { land = s.progress; } });
     const bounce = t => { const n = 7.5625, d = 2.75; if (t < 1 / d) return n * t * t; if (t < 2 / d) return n * (t -= 1.5 / d) * t + 0.75; if (t < 2.5 / d) return n * (t -= 2.25 / d) * t + 0.9375; return n * (t -= 2.625 / d) * t + 0.984375; };
     const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; const port = w / h < 1; { const a = w / h, fs = a < 1.15 ? 0.66 : Math.min(1, (10 * a - 7) / 10.8); hd.scale.setScalar(fs); if (a < 1.15) hdHome.set(-1.6, 0.2, 9); else hdHome.set(-(6.8 + 5.4 * fs), 0.2, 2.9); } cam.position.set(0, port ? 30 : 22, port ? 40 : 30); cam.lookAt(0, port ? 4 : 4.4, 0); cam.updateProjectionMatrix(); cam.userData.base = cam.position.clone(); };
-    resize(); addEventListener('resize', resize);
+    resize(); onStageResize(stage, resize);
     const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(-9, -9); let hovered = -1, lastCast = 0, sx = 0, mx = 0, active = -1, on = true, paused = false;
     stage.addEventListener('pointermove', e => { const b = stage.getBoundingClientRect(); ptr.x = (e.clientX - b.left) / b.width * 2 - 1; ptr.y = -(e.clientY - b.top) / b.height * 2 + 1; sx = ptr.x; lbl.style.left = (e.clientX - b.left) + 'px'; lbl.style.top = (e.clientY - b.top) + 'px'; });
     stage.addEventListener('pointerleave', () => { ptr.set(-9, -9); });
