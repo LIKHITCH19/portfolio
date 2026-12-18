@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disk read error — Likhit Vardhan Chiliveri</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#0A0A0A;color:#EFEFEC;font-family:"Geist Mono",ui-monospace,monospace}
+main{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(20px,6vw,80px);max-width:760px}
+p{font-size:clamp(15px,1.6vw,19px);line-height:1.7;margin:0 0 6px}
+.r{color:#D94B43}
+nav{margin-top:28px;display:flex;gap:22px;flex-wrap:wrap}
+a{color:#EFEFEC;font-size:clamp(15px,1.6vw,19px)}
+a:hover,a:focus-visible{color:#D94B43}
+.c::after{content:"_";animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.c::after{animation:none}}
+</style></head>
+<body><main>
+<p>A:\&gt; OPEN <span id="p">PAGE</span></p>
+<p class="r">Disk read error. Not ready reading drive A.</p>
+<p class="c">Abort, Retry, Fail?</p>
+<nav><a href="/">Abort: go to the home page</a><a href="javascript:location.reload()">Retry</a><a href="/#work">Fail over to the projects</a></nav>
+</main>
+<script>document.getElementById('p').textContent=(location.pathname.replace(/^\//,'')||'PAGE').toUpperCase().slice(0,40)</script>
+</body></html>

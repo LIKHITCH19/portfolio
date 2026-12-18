@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://likhit-chiliveri.pages.dev/sitemap.xml
