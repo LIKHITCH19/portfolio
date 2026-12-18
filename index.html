@@ -411,7 +411,7 @@ section{scroll-margin-top:90px}
 <meta property="og:description" content="Finding why the numbers moved. Seven case studies with live models and real data.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://likhit-chiliveri.pages.dev/">
-<meta property="og:image" content="https://likhit-chiliveri.pages.dev/assets/og.jpg">
+<meta property="og:image" content="https://likhit-chiliveri.pages.dev/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -491,7 +491,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
   <p class="h-hi dot scr" data-text="I'M LIKHIT">I'M LIKHIT</p>
   <h1 class="h-title dot scr kin" data-text="FINDING WHY THE NUMBERS MOVED">FINDING WHY THE NUMBERS MOVED</h1>
   <p class="h-sub">Business analyst &nbsp;/&nbsp; finance, operations, supply chain data</p>
-  <div id="diskStage" aria-hidden="true"><img class="fallback-img" src="assets/fallback-hero.jpg" alt=""></div>
+  <div id="diskStage" aria-hidden="true"><img class="fallback-img" src="fallback-hero.jpg" alt=""></div>
   <div class="drive" id="drive"><span>A:</span><span class="slot"></span><span class="led"></span><a href="#about" id="driveTxt">SCROLL TO INSERT · DRAG TO SPIN</a><span class="ej" aria-hidden="true"></span></div>
 </section>
 
@@ -639,7 +639,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
         <div class="badge" id="badge" aria-label="ID badge: Likhit Vardhan Chiliveri, Business Analyst">
           <div class="clip"></div><div class="hole"></div>
           <div class="top"><span>ANALYST PASS</span><span>NO. 1930</span></div>
-          <div class="photo"><img src="assets/likhit.jpg?v=2" alt="Likhit Vardhan Chiliveri" width="800" height="800"></div>
+          <div class="photo"><img src="likhit.jpg?v=2" alt="Likhit Vardhan Chiliveri" width="800" height="800"></div>
           <div class="nm">Likhit Vardhan Chiliveri</div>
           <div class="rl">Business Analyst</div>
           <div class="bar" aria-hidden="true"></div>
@@ -678,7 +678,7 @@ nav.pill a i{width:6px;height:6px;border-radius:50%;background:currentColor;opac
     <h2 class="dot scr kin" id="work-h" data-text="SELECTED WORK">SELECTED WORK</h2>
     <p>Seven disks, seven public repositories. Short on time? Start with the four marked <b style="color:var(--red)">★</b>. Click one to take it out.</p>
   </div>
-  <div id="caseStage" tabindex="0" role="application" aria-label="Disk case. Use left and right arrow keys to choose a disk and Enter to take it out. The same projects are listed as buttons below."><img class="fallback-img" src="assets/fallback-case.jpg" alt=""><div class="lbl" id="hoverLbl" aria-live="polite"></div><div class="tip">HOVER TO LIFT &nbsp;·&nbsp; CLICK TO TAKE IT OUT &nbsp;·&nbsp; ← → ENTER</div></div>
+  <div id="caseStage" tabindex="0" role="application" aria-label="Disk case. Use left and right arrow keys to choose a disk and Enter to take it out. The same projects are listed as buttons below."><img class="fallback-img" src="fallback-case.jpg" alt=""><div class="lbl" id="hoverLbl" aria-live="polite"></div><div class="tip">HOVER TO LIFT &nbsp;·&nbsp; CLICK TO TAKE IT OUT &nbsp;·&nbsp; ← → ENTER</div></div>
   <div class="disklist"><ol id="diskList"></ol></div>
 </section>
 
@@ -935,7 +935,7 @@ window.PROJECTS = [
  { id:'chipotle', cap:'forecast error', audit:{"limits": ["Built only from public filings and management commentary.", "Lever effects assume the other drivers stay put; in practice a price increase would also move traffic.", "The 7 bps result was close partly by luck: two errors offset."], "next": ["Test one extra point of price in a few markets and track transactions weekly against control markets.", "Ask for a return-on-spend review of the marketing step-up and the delivery fee mix before the 2027 marketing budget is set.", "Report transactions, check, food cost per transaction, labor hours, other operating cost and the new-restaurant gap monthly."], "call": "Budget 2027 restaurant-level margin at 22\u201323%, not a return to the 26\u201327% of 2023\u201324, and say so early. Price is the only lever big enough to close the gap on its own."}, no:1, star:true, color:'#1c1c1e', ink:'#1d2f7a', label:'CHIPOTLE FP&A', lines:['2027 margin budget','Q3 call, made early'],
    tag:'FP&A · public-company model', title:'Chipotle: a 2027 margin budget and a Q3 forecast made before earnings',
    sum:"Chipotle's restaurant-level margin fell 2.1 points in Q2 2026. I rebuilt 23 quarters of SEC filings into a driver model to find out why, budgeted 2027, and published a Q3 forecast twelve days before the results.",
-   stat:'7 BPS', statL:'Q3 2026 restaurant-level margin forecast error', img1:'assets/chipotle-1.jpg', img2:'assets/chipotle-2.jpg', cap2:'Tableau dashboard: actuals and three forecast scenarios through Q4 2027.',
+   stat:'7 BPS', statL:'Q3 2026 restaurant-level margin forecast error', img1:'chipotle-1.jpg', img2:'chipotle-2.jpg', cap2:'Tableau dashboard: actuals and three forecast scenarios through Q4 2027.',
    rows:[['Question',"What took 2.1 points off the margin, what should 2027 assume, and can a driver model call the next quarter?"],
          ['Data','23 quarters of 10-Q/10-K filings and earnings releases, BLS food-away-from-home CPI, LTM figures for CAVA, Sweetgreen and Shake Shack.'],
          ['Approach','Driver-based Excel model (transactions × check, price vs mix), a margin bridge, Base / Upside / Downside scenarios, Python time-series baselines.'],
@@ -946,7 +946,7 @@ window.PROJECTS = [
  { id:'dfw', cap:'delay cost, 2025', audit:{"limits": ["Delay causes are reported by the airlines, only for flights 15+ minutes late, and the carrier vs NAS split is partly a judgment call.", "The padding what-if is rough: one buffer minute absorbs one minute of delay, with no cost for gates, crews or fewer flights per plane.", "Dollar figures use one industry-average cost per minute for every aircraft type."], "next": ["Look at swap decisions: about a third of inherited delay comes from planes swapped in that were already due late, roughly $87M a year.", "Re-time the chronically delayed summer DFW\u2013DEN flights before May, not after."], "call": "Fix the evening bank first: add buffer to tight mainline turns on 6 pm to 10 pm departures and treat 60 minutes as the floor for mainline turns. Don't pad mornings."}, no:2, star:true, color:'#2b5fc7', ink:'#111', label:'DFW DELAYS / SQL', lines:["where AA's hub","loses time"],
    tag:'SQL · operations root cause', title:"DFW flight delays: where American's hub loses time",
    sum:'4.4 million BTS on-time records in PostgreSQL, 12 ordered SQL scripts and 11 data-quality checks, to find which delay causes American could actually act on at DFW.',
-   stat:'$506M', statL:"rough 2025 cost of delay on American's DFW departures", img1:'assets/dfw-1.jpg', img2:'assets/dfw-2.jpg', cap2:'On-time departure rate falls through the day as late-arriving aircraft stack up.',
+   stat:'$506M', statL:"rough 2025 cost of delay on American's DFW departures", img1:'dfw-1.jpg', img2:'dfw-2.jpg', cap2:'On-time departure rate falls through the day as late-arriving aircraft stack up.',
    rows:[['Question',"Where does DFW rank among American's hubs on departure punctuality, and which causes are controllable?"],
          ['Data','Bureau of Transportation Statistics on-time performance, 4.4M flight records, with carrier, weather, NAS, security and late-aircraft delay minutes.'],
          ['Approach','Staging tables and 11 data-quality checks, then window functions for ranks and rolling averages, a cause decomposition by hour, and a knock-on model for late aircraft.'],
@@ -957,7 +957,7 @@ window.PROJECTS = [
  { id:'tariffs', cap:'added duty a year', audit:{"limits": ["HS6 codes are broad, so every rate is an average across a whole code; Section 232 and USMCA are decided at 10 digits or per shipment.", "If the IEEPA refunds are paid, the real cost for Feb 2025 \u2013 Feb 2026 is lower than shown.", "The importer in the scenario model is made up; freight rates and sourcing mix are placeholders."], "next": ["Add office chairs and sofa beds (new codes are already in the fetch script).", "Go down to 10-digit HTS codes to separate what Section 232 actually covers.", "Rerun when Census publishes the first full months under the new Section 301 rates."], "call": "Move the lines with the biggest duty gap first. In the model a Vietnam shift returns about 6.1% of landed cost and Mexico more (9.3%), but check USMCA qualification before counting on Mexico."}, no:3, star:true, color:'#f1c21b', ink:'#1d2f7a', label:'FURNITURE TARIFFS', lines:['duty 5.3% → 17.5%','where to source now'],
    tag:'Supply chain · landed cost', title:'US furniture imports: tariff exposure and the sourcing shift',
    sum:'41,000+ Census trade records pulled through the API and analyzed in Python and SQL (DuckDB), to measure what the 2025–26 tariffs did to furniture imports and what a mid-size importer should do.',
-   stat:'$3.8B', statL:'added duty a year as the effective rate tripled', img1:'assets/tariff-1.jpg', img2:'assets/tariff-2.jpg', cap2:'China lost 11 points of import share; Vietnam gained the most.',
+   stat:'$3.8B', statL:'added duty a year as the effective rate tripled', img1:'tariff-1.jpg', img2:'tariff-2.jpg', cap2:'China lost 11 points of import share; Vietnam gained the most.',
    rows:[['Question','How did the tariffs reshape US furniture imports, and which sourcing move recovers margin?'],
          ['Data','US Census international trade API, 12 furniture lines in HS chapter 94, by country and month, with tariff schedules applied by period.'],
          ['Approach','Python and SQL for the trade series, an Excel landed-cost model by origin, sourcing scenarios, and a Plotly dashboard.'],
@@ -967,7 +967,7 @@ window.PROJECTS = [
  { id:'ti', cap:'payback year', audit:{"limits": ["Data runs through Q3 2026; full-year 2026 figures are my estimates, so 2026 guidance is not graded.", "CHIPS Act proceeds are not tagged in XBRL and come from TI's own tables.", "Peer free cash flow excludes government funding. Not investment advice."], "next": ["Test payback against different credit rules for new-fab revenue (above the 2022 peak vs all revenue).", "Track trailing capex-to-depreciation each quarter as the early signal."], "call": "The bet pays back around 2031 in the base case (not by 2035 on the strict view), and operating cash flow margin matters more than growth: at 6% growth, payback runs from 2034 at a 38% margin to 2030 at 50%."}, no:4, star:true, color:'#8b8f96', ink:'#111', label:'TI CAPEX PAYBACK', lines:['300mm fab bet','paid back by 2031?'],
    tag:'Capital planning', title:"Texas Instruments: did the 300mm fab bet pay back?",
    sum:'TI spent about $5B a year from 2023 to 2025 on 300mm fabs. I scored that spend against TI\'s own guidance and modeled when, and whether, it pays back.',
-   stat:'2031', statL:'base-case payback year, if new fabs get credit for revenue above the 2022 peak', img1:'assets/ti-1.jpg', img2:'assets/ti-2.jpg', cap2:'Free cash flow margin against the 2016–2020 average.',
+   stat:'2031', statL:'base-case payback year, if new fabs get credit for revenue above the 2022 peak', img1:'ti-1.jpg', img2:'ti-2.jpg', cap2:'Free cash flow margin against the 2016–2020 average.',
    rows:[['Question','How close did TI land to its capital guidance, has the investment paid back, and what do 2027–2030 capex and free cash flow look like?'],
          ['Data','SEC company facts for TI and four analog peers, earnings releases, and 13 call transcripts (2023–2026).'],
          ['Approach','SQLite with CTEs and window functions, a free local LLM to pull guidance quotes from transcripts (each quote checked against the source), an Excel capital model with live formulas, a two-page capital memo, 50 tie-out tests.'],
@@ -977,7 +977,7 @@ window.PROJECTS = [
  { id:'supply-chain', cap:'late rate, worst lane', audit:{"limits": ["Freight cost and weight exist for only about 60% of shipments; the rest bundle freight or invoice it separately.", "Historical data (2006\u20132015); I'm not claiming these bottlenecks exist today.", "\"On time\" means on or before the scheduled date in the data, not a contractual SLA."], "next": ["Check whether all 650 air-charter shipments needed that urgency, or whether better forecasting would have avoided some.", "Investigate Congo, DRC as an in-country logistics problem, separately from the network."], "call": "Direct-from-vendor beat routing through a regional DC on both speed and cost here. That is counterintuitive, so I'd take it to whoever runs RDC operations before acting on one cut of the data."}, no:5, star:false, color:'#2f8f5b', ink:'#111', label:'SUPPLY CHAIN DELIVERY', lines:['10,324 real shipments','air vs ocean vs RDC'],
    tag:'Logistics KPIs', title:'Global health supply chain: why some shipments arrive late',
    sum:'10,324 real shipment records from a PEPFAR/USAID supply chain program across about 40 countries, cleaned with non-numeric freight fields flagged, not imputed, then queried in SQLite.',
-   stat:'24.9%', statL:'late-delivery rate into Congo, DRC', img1:'assets/supply-1.jpg', img2:'assets/supply-2.jpg', cap2:'Air charter costs about 5× scheduled air per kilogram.',
+   stat:'24.9%', statL:'late-delivery rate into Congo, DRC', img1:'supply-1.jpg', img2:'supply-2.jpg', cap2:'Air charter costs about 5× scheduled air per kilogram.',
    rows:[['Question','Which modes, lanes and channels drive late deliveries and freight cost?'],
          ['Data','SCMS Delivery History Dataset (Mendeley Data). About 40% of freight fields are text like "Invoiced Separately"; I kept a reason column instead of guessing a number.'],
          ['Approach','pandas cleaning, a SQLite database, six business-question queries, four charts.'],
@@ -988,7 +988,7 @@ window.PROJECTS = [
  { id:'swiggy', cap:'sales understated', audit:{"limits": ["January to August 2025 only.", "No cost column in the data, so the dashboard reports sales and ratings, not profit."], "next": ["Add a check cell that totals raw rows against the dashboard KPI, so a stuck slicer shows up immediately."], "call": "The lesson I kept: reconcile the headline number to the raw table before anyone reads the chart. A leftover filter cost 13% of sales."}, no:6, star:false, color:'#f07a1a', ink:'#111', label:'SWIGGY DASHBOARD', lines:['197K order lines','found a 13% gap'],
    tag:'Excel · data quality', title:'Swiggy sales: the Excel dashboard that was quietly wrong',
    sum:'An interactive Excel dashboard on 197,000+ Swiggy order lines across 28 states. Going back through it, I found a leftover slicer filter that had excluded January from every KPI.',
-   stat:'13%', statL:'sales understated before the fix', img1:'assets/swiggy-1.jpg', img2:null,
+   stat:'13%', statL:'sales understated before the fix', img1:'swiggy-1.jpg', img2:null,
    rows:[['Question','What do sales, ratings and order values look like by month, city and food type, and can the dashboard be trusted?'],
          ['Approach','PivotTables, PivotCharts and slicers on an Excel Table; formulas for veg/non-veg classification and week numbers.'],
          ['Result','Total sales were showing ₹46.19M instead of ₹53.01M because January was filtered out; fixed, with the order and rating counts corrected too.',1],
@@ -997,7 +997,7 @@ window.PROJECTS = [
  { id:'admissions', cap:'GRE + CGPA fit', audit:{"limits": ["Chance of Admit is a 0\u20131 score, not a real admit/reject outcome.", "Residuals are skewed and not constant-variance, so p-values are approximate.", "Only two predictors, as the assignment asked."], "next": ["Add SOP, LOR and research to explain the large residuals."], "call": "Look at CGPA first: 10 GRE points are worth only about 3 percentage points, so a retake buys relatively little for someone near the pool average."}, no:7, star:false, color:'#e9e7e1', ink:'#1d2f7a', label:'GRAD ADMISSIONS', lines:['Minitab → Python','3 corrections'],
    tag:'Statistics', title:'Graduate admissions: a coursework analysis, replicated and corrected',
    sum:'My DSCI 5180 Minitab project, rebuilt in Python, with three corrections and added residual diagnostics written up alongside.',
-   stat:'R² 78.1%', statL:'chance of admit on GRE and CGPA', img1:'assets/admit-1.jpg', img2:'assets/admit-2.jpg', cap2:'Standardized coefficients: CGPA carries far more weight than GRE.',
+   stat:'R² 78.1%', statL:'chance of admit on GRE and CGPA', img1:'admit-1.jpg', img2:'admit-2.jpg', cap2:'Standardized coefficients: CGPA carries far more weight than GRE.',
    rows:[['Approach','Python replication of the Minitab output: normal distribution checks, confidence intervals with a coverage simulation, a t-test, and regression with residual diagnostics.'],
          ['Result','Standardized betas 0.67 (CGPA) vs 0.25 (GRE). The t-test at n=40 had power of only 0.30, and multicollinearity is moderate (VIF 3.27), not absent.',1],
          ['Tools',['Python','statsmodels','Minitab']]],
@@ -1279,9 +1279,9 @@ function chipotleLab(el) {
 let SQL = null, DB = null;
 async function loadDB() {
   if (DB) return DB;
-  await new Promise((res, rej) => { if (window.initSqlJs) return res(); const s = document.createElement('script'); s.src = 'lib/sql-wasm.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
-  SQL = SQL || await window.initSqlJs({ locateFile: f => 'lib/' + f });
-  const data = await fetch('data/dfw.json').then(r => r.json());
+  await new Promise((res, rej) => { if (window.initSqlJs) return res(); const s = document.createElement('script'); s.src = 'sql-wasm.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  SQL = SQL || await window.initSqlJs({ locateFile: f => f });
+  const data = await fetch('dfw.json').then(r => r.json());
   DB = new SQL.Database();
   for (const [t, { cols, rows }] of Object.entries(data)) {
     DB.run(`CREATE TABLE ${t} (${cols.map(([n, ty]) => `"${n}" ${ty}`).join(', ')})`);
